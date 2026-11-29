@@ -243,7 +243,7 @@ body.editing #tl text:hover{text-decoration:underline}
     <dl class="facts">
       <div class="fact"><dt>Closed user beta</dt><dd>17 Jun 2026</dd></div>
       <div class="fact"><dt>Development</dt><dd>35 commits in two private repositories, 27 May to 17 Jun</dd></div>
-      <div class="fact"><dt>Research paper reading</dt><dd>From early Oct; 19 papers logged by 25 Nov</dd></div>
+      <div class="fact"><dt>Research paper reading</dt><dd>From early Oct; 30 papers logged by 26 Nov</dd></div>
       <div class="fact"><dt>Thesis draft</dt><dd>37 pages, 8 chapters plus appendix; results chapter pending</dd></div>
     </dl>
   </div>
@@ -260,7 +260,7 @@ body.editing #tl text:hover{text-decoration:underline}
     <tbody>
       <tr>
         <td data-label="Part"><strong>1 Research</strong><span class="req">Question, literature, study, insights. Gate M1, slides approval. Thesis Ch. 1–4, 7–8.</span></td>
-        <td data-label="Done"><ul><li>Question, hypothesis and Design Science method written</li><li>Literature review drafted with 19 logged papers</li><li>Test design: ground truth, contamination guard, measures</li></ul></td>
+        <td data-label="Done"><ul><li>Question, hypothesis and Design Science method written</li><li>Literature review drafted with 30 logged papers</li><li>Test design: ground truth, contamination guard, measures</li></ul></td>
         <td data-label="Open"><ul><li>Retrieval pipeline</li><li>Evaluation run</li><li>Results</li></ul></td>
         <td data-label="Status"><span class="st part">In progress</span></td>
       </tr>
@@ -316,6 +316,7 @@ body.editing #tl text:hover{text-decoration:underline}
       <tr><td class="d" data-label="Date">22 Oct</td><td data-label="What happened">Product viability review against established patent-search vendors. Outcome: the evaluation of grounded retrieval is the asset; scores are removed from the product direction.</td><td class="src" data-label="Evidence">Council transcript</td></tr>
       <tr><td class="d" data-label="Date">Nov</td><td data-label="What happened">Thesis draft built in the department format: 8 chapters and appendix, 37 pages, validated.</td><td class="src" data-label="Evidence">Thesis draft</td></tr>
       <tr><td class="d" data-label="Date">25 Nov</td><td data-label="What happened">Sources log completed (competitor prices, token costs, market events). 19 papers on LLM prior-art search logged and cited in the literature review. THI and APO rules on AI use researched. Dean's briefing mapped to the thesis.</td><td class="src" data-label="Evidence">Project docs</td></tr>
+      <tr><td class="d" data-label="Date">26 Nov</td><td data-label="What happened">11 more papers logged and cited (AI hallucination, model drift, benchmark contamination, trust in automation, patent search practice). 30 papers and 58 numbered sources in total. Bibliography checked for author names, DOIs and outdated facts.</td><td class="src" data-label="Evidence">Project docs</td></tr>
     </tbody>
   </table>
   </div>
@@ -331,12 +332,12 @@ body.editing #tl text:hover{text-decoration:underline}
     <tbody>
       <tr><td data-label="Area"><strong>Application</strong></td>
         <td data-label="Done"><ul><li>Version 1 running with sign-in, quick and deep scan, PDF export, feedback form</li><li>Closed beta completed</li><li>Defects catalogued in the thesis (Ch. 5.3)</li></ul></td>
-        <td data-label="Open"><ul><li>Fix invented citations and silent parser failure</li><li>Close open setup endpoints and weak defaults</li><li>Patent retrieval from PatentsView, top 20 documents, LLM ranking</li><li>Pinned model and logged prompts</li></ul></td></tr>
+        <td data-label="Open"><ul><li>Fix invented citations and silent parser failure</li><li>Close open setup endpoints and weak defaults</li><li>EPO Open Patent Services (OPS) access: register and test the key</li><li>Patent retrieval from EPO OPS, top 20 documents, LLM ranking</li><li>Pinned model and logged prompts</li></ul></td></tr>
       <tr><td data-label="Area"><strong>Evaluation</strong></td>
         <td data-label="Done"><ul><li>Design: examiner X/Y citations as ground truth, post-cutoff filings, control against treatment</li></ul></td>
         <td data-label="Open"><ul><li>Count qualifying filings first; set test size from the count</li><li>Run both conditions, compute retrieval and citation quality</li><li>Small expert rating study with consent</li></ul></td></tr>
       <tr><td data-label="Area"><strong>Thesis text</strong></td>
-        <td data-label="Done"><ul><li>Introduction, theory, case studies, method, artifact, business concept drafted</li><li>Bibliography with 38 numbered sources; AI-use log started</li></ul></td>
+        <td data-label="Done"><ul><li>Introduction, theory, case studies, method, artifact, business concept drafted</li><li>Bibliography with 58 numbered sources; AI-use log started</li></ul></td>
         <td data-label="Open"><ul><li>Results, discussion and recommendations</li><li>Theory sources for patent law, trust in automation, model drift</li><li>Executive summary, pitch deck, design brief</li></ul></td></tr>
     </tbody>
   </table>
@@ -391,8 +392,8 @@ body.editing #tl text:hover{text-decoration:underline}
   <table class="t-plan">
     <thead><tr><th>Step</th><th>Dates</th><th>Work</th></tr></thead>
     <tbody>
-      <tr><td class="d" data-label="Step">1</td><td class="d" data-label="Dates">26 Nov – 9 Dec</td><td data-label="Work"><strong>Scope and fixes.</strong> Agree scope. Fix citation and parser defects and the open endpoints. Count qualifying test filings and set the test size.</td></tr>
-      <tr><td class="d" data-label="Step">2</td><td class="d" data-label="Dates">10 – 23 Dec</td><td data-label="Work"><strong>Retrieval pipeline.</strong> PatentsView search, top 20, LLM ranking, pinned model, prompt logging.</td></tr>
+      <tr><td class="d" data-label="Step">1</td><td class="d" data-label="Dates">26 Nov – 9 Dec</td><td data-label="Work"><strong>Scope and fixes.</strong> Agree scope. Register for EPO OPS access and test the key. Fix citation and parser defects and the open endpoints. Count qualifying test filings and set the test size.</td></tr>
+      <tr><td class="d" data-label="Step">2</td><td class="d" data-label="Dates">10 – 23 Dec</td><td data-label="Work"><strong>Retrieval pipeline.</strong> EPO OPS search, top 20, LLM ranking, pinned model, prompt logging.</td></tr>
       <tr><td class="d" data-label="Step">3</td><td class="d" data-label="Dates">24 Dec – 6 Jan</td><td data-label="Work"><strong>Evaluation run and results page.</strong> Score control and treatment against examiner citations. Build the evidence-first results page.</td></tr>
       <tr><td class="d" data-label="Step">4</td><td class="d" data-label="Dates">7 – 16 Jan</td><td data-label="Work"><strong>Pretest.</strong> Short observed test with a small group, feedback and barriers documented.</td></tr>
       <tr><td class="d" data-label="Step">5</td><td class="d" data-label="Dates">17 – 27 Jan</td><td data-label="Work"><strong>Write-up and deliverables.</strong> Results and discussion, executive summary, pitch deck, design brief and rationale.</td></tr>
@@ -559,7 +560,7 @@ body.editing #tl text:hover{text-decoration:underline}
   lines(X(2026,10,22)+4,y2c+30,['22 Oct: viability review,','evaluation is the asset'],{size:12,anchor:'end'});
   dot(tx,y2c,'var(--accent)');
   leader(tx,y2c+6,y2c+16);
-  lines(tx+6,y2c+30,['25 Nov: 19 papers logged,','cited in literature review'],{size:12});
+  lines(tx+6,y2c+30,['25–26 Nov: 30 papers logged,','cited in literature review'],{size:12});
 
   // Lane 3: Thesis text (centre y=290)
   var y3c = 300;
